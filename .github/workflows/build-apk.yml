@@ -36,6 +36,7 @@ jobs:
       - name: Prepare web files
         run: |
           mkdir -p www
+          python3 apply_changes.py index.html
           cp index.html www/index.html
 
       - name: Remove old Android project
