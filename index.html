@@ -49,6 +49,19 @@ body{background:var(--bg);display:flex;min-height:100vh;position:relative}
 <button class="nav-btn" onclick="switchPage('rep-pg',this)">📅 महीने की रिपोर्ट</button>
 <button class="nav-btn" onclick="openWA()">📲 WhatsApp पर बिल भेजें</button>
 <button class="nav-btn" onclick="switchPage('hist-pg',this)">📊 View History</button>
+  <button class="nav-btn"
+        onclick="window.open('YOUR_AI_WEBSITE_LINK','_system')"
+        style="display:flex;align-items:center;gap:10px;">
+
+    <img src="assets/kalpvruksha-ai.png"
+         alt="कल्पवृक्ष AI"
+         style="width:32px;height:32px;object-fit:contain;flex-shrink:0;">
+
+    <span style="font-weight:bold;white-space:nowrap;">
+        <span style="color:#f8fafc;">कल्पवृक्ष</span>
+        <span style="color:#ff9000;">AI</span>
+    </span>
+  </button>
 <div>
 <label class="nav-btn" style="background:#5b21b6;color:white;text-align:center;font-size:.9rem;font-weight:bold;padding:10px;cursor:pointer">📥 पूरा Backup Folder Load करें
 <input type="file" id="driveImportFile" webkitdirectory directory multiple onchange="loadFromDrive()" style="display:none"></label>
